@@ -1,10 +1,31 @@
 import { NgModule } from '@angular/core';
-import { RouterModule, Routes } from '@angular/router';
 
-const routes: Routes = [];
+import {
+  RouterModule,
+  Routes
+} from '@angular/router';
+
+import {
+  UserDashboardComponent
+} from './dashboard/user-dashboard/user-dashboard.component';
+
+const routes: Routes = [
+
+  {
+    path: '',
+    component: UserDashboardComponent
+  }
+
+];
 
 @NgModule({
-  imports: [RouterModule.forRoot(routes)],
+
+  imports: [
+    RouterModule.forRoot(routes)
+  ],
+
   exports: [RouterModule]
+
 })
-export class AppRoutingModule { }
+
+export class AppRoutingModule {}

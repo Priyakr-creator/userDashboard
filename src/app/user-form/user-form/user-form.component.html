@@ -1,0 +1,94 @@
+<div class="modal-container">
+
+  <h2>Add New User</h2>
+
+  <form
+    [formGroup]="userForm"
+    (ngSubmit)="submit()">
+
+    <div class="form-group">
+
+      <label>Name</label>
+
+      <input
+        type="text"
+        formControlName="name">
+
+      <div
+        class="error"
+        *ngIf="
+          userForm.controls.name.touched &&
+          userForm.controls.name.invalid
+        ">
+
+        Name is required
+
+      </div>
+
+    </div>
+
+    <div class="form-group">
+
+      <label>Email</label>
+
+      <input
+        type="email"
+        formControlName="email">
+
+      <div
+        class="error"
+        *ngIf="
+          userForm.controls.email.touched &&
+          userForm.controls.email.invalid
+        ">
+
+        Valid email required
+
+      </div>
+
+    </div>
+
+    <div class="form-group">
+
+      <label>Role</label>
+
+      <select formControlName="role">
+
+        <option value="">
+          Select Role
+        </option>
+
+        <option value="Admin">
+          Admin
+        </option>
+
+        <option value="Editor">
+          Editor
+        </option>
+
+        <option value="Viewer">
+          Viewer
+        </option>
+
+      </select>
+
+      <div
+        class="error"
+        *ngIf="
+          userForm.controls.role.touched &&
+          userForm.controls.role.invalid
+        ">
+
+        Role required
+
+      </div>
+
+    </div>
+
+    <button type="submit">
+      Save User
+    </button>
+
+  </form>
+
+</div>

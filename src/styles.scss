@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f7fb;
+}
+
+button {
+  height: 48px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1c4980;
+  color: white;
+  cursor: pointer;
+}
